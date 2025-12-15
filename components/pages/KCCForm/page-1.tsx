@@ -7,7 +7,7 @@ interface Page1Props {
 
 export default function Page1({ data }: Page1Props) {
   const [userData, setUserData] = useState<any>({});
-  console.log(userData)
+  console.log("giir"+data)
   
   useEffect(() => {
     // Using useEffect to handle localStorage since it's client-side only

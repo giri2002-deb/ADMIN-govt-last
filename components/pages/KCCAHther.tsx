@@ -875,7 +875,7 @@ const downloadPDF = async () => {
     };
 
     try {
-      const response = await fetch(`${API_URL}/api/Kccahdata`, {
+      const response = await fetch(`${API_URL}/api/kccahdata`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(exportObj),
